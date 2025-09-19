@@ -1,0 +1,7 @@
+{
+	"name": "node-pnpm",
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+	"onCreateCommand": "npm i -g pnpm@9 && pnpm -v && pnpm config set store-dir /workspaces/.pnpm-store && pnpm install --frozen-lockfile",
+	"updateContentCommand": "pnpm install --frozen-lockfile",
+	"postCreateCommand": "echo Ready"
+}
